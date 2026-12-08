@@ -1,0 +1,418 @@
+[
+  {
+    "id": "stp",
+    "en": "STP Analysis",
+    "ja": "STP分析",
+    "parents": [
+      "understanding"
+    ],
+    "related": [
+      "positioning",
+      "persona"
+    ],
+    "definition": "市場を分け、狙う顧客層を選び、比較されたときに占めたい位置を決める枠組み。",
+    "purpose": "限られた予算を、選ばれる見込みのある市場に集中する。",
+    "application": "業種や企業規模ごとに検討条件を調べ、優先顧客に合うページを用意する。",
+    "example": "小ロットを求める食品メーカー向けに、最小発注数・試作期間・発注事例をまとめた受託製造ページ。",
+    "importance": 5,
+    "source": "OpenStax, Principles of Marketing, §5.6 Product Positioning",
+    "url": "https://openstax.org/books/principles-marketing/pages/5-6-product-positioning"
+  },
+  {
+    "id": "persona",
+    "en": "Persona Analysis",
+    "ja": "ペルソナ分析",
+    "parents": [
+      "understanding"
+    ],
+    "related": [
+      "stp",
+      "jtbd",
+      "journey"
+    ],
+    "definition": "調査で繰り返し見つかった目的や行動を、一人の代表的な顧客像として表す手法。",
+    "purpose": "設計者同士が、誰の判断を助けるかについて認識をそろえる。",
+    "application": "問い合わせ記録と顧客面談から、役割・決裁範囲・不安・必要な根拠を拾い出す。",
+    "example": "初めて外注先を探す総務担当者向けに、依頼の流れと上司に回せる見積もり例を掲載する。",
+    "importance": 4,
+    "source": "OpenStax, Principles of Marketing, §2.3 Purpose and Structure of the Marketing Plan",
+    "url": "https://openstax.org/books/principles-marketing/pages/2-3-purpose-and-structure-of-the-marketing-plan"
+  },
+  {
+    "id": "jtbd",
+    "en": "Jobs to Be Done",
+    "ja": "ジョブ理論（JTBD）",
+    "parents": [
+      "understanding"
+    ],
+    "related": [
+      "vpc",
+      "customer-value",
+      "persona"
+    ],
+    "definition": "人が特定の状況で遂げたい進歩に着目し、商品やサービスを選ぶ理由を説明する理論。",
+    "purpose": "購入のきっかけと、現在の方法から乗り換える理由を見つける。",
+    "application": "直近の導入について、発端・試した代替策・決め手をインタビューし、用途別に紹介する。",
+    "example": "「月末の請求処理を一人で終えたい」という場面から、一括発行までの画面と作業手順を見せる。",
+    "importance": 4,
+    "source": "Christensen Institute, Jobs to Be Done Theory",
+    "url": "https://www.christenseninstitute.org/theory/jobs-to-be-done/"
+  },
+  {
+    "id": "vpc",
+    "en": "Value Proposition Canvas",
+    "ja": "バリュープロポジションキャンバス",
+    "parents": [
+      "understanding",
+      "proposition"
+    ],
+    "related": [
+      "jtbd",
+      "customer-value"
+    ],
+    "definition": "顧客のジョブ・苦痛・利得と、商品やサービス、その苦痛を和らげる働きや利得を生む働きを対応づける図。",
+    "purpose": "提案が顧客の優先課題に合うかを検証する。",
+    "application": "顧客面談で頻出した負担ごとに、対応する提供機能と、その効果を示す証拠を並べる。",
+    "example": "「転記に時間がかかる」「入力ミスが心配」という課題に、CSV取込の実演と検証手順を添える。",
+    "importance": 4,
+    "source": "Strategyzer, The Value Proposition Canvas",
+    "url": "https://www.strategyzer.com/library/the-value-proposition-canvas"
+  },
+  {
+    "id": "aida",
+    "en": "AIDA Model",
+    "ja": "AIDAモデル",
+    "parents": [
+      "understanding"
+    ],
+    "related": [
+      "aisas",
+      "journey"
+    ],
+    "definition": "注意・興味・欲求・行動の四段階で、訴求への反応を捉えるモデル。",
+    "purpose": "読み手が気づいてから行動するまでに必要な情報を洗い出す。",
+    "application": "見出しで課題を示し、仕組み・利用後の利点・次の行動を一続きに設計する。",
+    "example": "展示会の案内を、参加者の悩み、実演内容、持ち帰れる資料、参加登録の順に構成する。",
+    "importance": 3,
+    "source": "OpenStax, Principles of Marketing, §15.3 Steps in the Personal Selling Process",
+    "url": "https://openstax.org/books/principles-marketing/pages/15-3-steps-in-the-personal-selling-process"
+  },
+  {
+    "id": "aisas",
+    "en": "AISAS Model",
+    "ja": "AISASモデル",
+    "parents": [
+      "understanding"
+    ],
+    "related": [
+      "aida",
+      "journey"
+    ],
+    "definition": "注意・興味・検索・行動・共有の五つから、生活者自身による情報探索と発信を捉える購買行動モデル。",
+    "purpose": "検索時の疑問と、体験後に共有される情報を設計に含める。",
+    "application": "認知広告の遷移先に加え、指名検索・比較検索から到着するFAQや事例ページも整える。",
+    "example": "展示会で製品を知った人が型番で検索し、仕様表を確認し、導入後に活用事例を社内共有できる製品ページ。",
+    "importance": 3,
+    "source": "電通報「Dual AISASで考える、もっと売るための戦略」",
+    "url": "https://dentsu-ho.com/articles/3100"
+  },
+  {
+    "id": "journey",
+    "en": "Customer Journey",
+    "ja": "カスタマージャーニー",
+    "parents": [
+      "understanding"
+    ],
+    "related": [
+      "persona",
+      "aisas",
+      "distribution"
+    ],
+    "definition": "顧客が目的を達成するまでの行動・接点・感情を、時間に沿って捉える考え方。",
+    "purpose": "顧客が迷う接点と、次に必要な支援を特定する。",
+    "application": "初回訪問から検討・問い合わせ・利用開始までを、面談や行動記録をもとに図にする。",
+    "example": "比較中の担当者には選定表、稟議中の担当者には費用見本、導入担当者には初期設定ガイドを用意する。",
+    "importance": 5,
+    "source": "Nielsen Norman Group, Journey Mapping 101",
+    "url": "https://www.nngroup.com/articles/journey-mapping-101/"
+  },
+  {
+    "id": "elm",
+    "en": "Elaboration Likelihood Model",
+    "ja": "精緻化見込みモデル（ELM）",
+    "parents": [
+      "understanding"
+    ],
+    "related": [
+      "communication",
+      "journey"
+    ],
+    "definition": "受け手の動機と能力に応じ、論拠を吟味する程度や周辺的な手がかりの働きが変わると考える説得モデル。",
+    "purpose": "読者が判断にかけられる時間や知識に合う情報を設計する。",
+    "application": "要点を素早く把握できる要約に加え、仕様・測定条件・選定根拠を詳しく読める導線を設ける。",
+    "example": "性能比較の冒頭に用途別の結論を示し、検証したい技術者には測定環境と生データを提供する。",
+    "importance": 3,
+    "source": "Richard E. Petty & John T. Cacioppo, The Elaboration Likelihood Model of Persuasion（1986）",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0065260108602142"
+  },
+  {
+    "id": "three-v",
+    "en": "3-V Framework",
+    "ja": "3-Vフレームワーク",
+    "parents": [
+      "proposition"
+    ],
+    "related": [
+      "seven-t"
+    ],
+    "definition": "価値提案を、顧客・自社・協力者の三者が得る価値から捉えるChernevの枠組み。",
+    "purpose": "三者の利害を整理し、継続して提供できる条件を定める。",
+    "application": "提案書で三者の便益を確認し、顧客向け・パートナー向けの訴求を適切なページに配分する。",
+    "example": "修理受付サービスで、利用者の待ち時間短縮、自社の継続収益、修理店の安定受注を整理する。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "customer-value",
+    "en": "Customer Value",
+    "ja": "顧客価値",
+    "parents": [
+      "three-v"
+    ],
+    "related": [
+      "vpc",
+      "jtbd",
+      "price"
+    ],
+    "definition": "顧客が得られる便益と、金銭・時間・労力などの負担を、利用可能な代替策と照らして評価した価値。",
+    "purpose": "顧客がその提案を選ぶ理由を明確にする。",
+    "application": "顧客自身が比較する項目に沿って、効果と導入負担の双方を提示する。",
+    "example": "導入事例に、作業時間の変化だけでなく、初期設定に要した人員と期間も記載する。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "company-value",
+    "en": "Company Value",
+    "ja": "自社価値",
+    "parents": [
+      "three-v"
+    ],
+    "related": [
+      "price",
+      "product"
+    ],
+    "definition": "自社が提供活動から得る利益や学習、継続契約などの事業上の価値。",
+    "purpose": "顧客獲得と自社の事業目標を整合させる。",
+    "application": "利益や継続率に結び付く問い合わせを定義し、対応範囲と商談条件をページに反映する。",
+    "example": "保守契約が事業の柱なら、単発修理ページにも年間契約の対象設備・条件を提示する。",
+    "importance": 4,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "collaborator-value",
+    "en": "Collaborator Value",
+    "ja": "協力者価値",
+    "parents": [
+      "three-v"
+    ],
+    "related": [
+      "distribution",
+      "service"
+    ],
+    "definition": "販売代理店や供給パートナーなど、提案の実現に協力する相手が参加によって得る価値。",
+    "purpose": "協力する動機と負担を把握し、持続可能な関係をつくる。",
+    "application": "代理店募集ページで報酬の仕組み、営業支援、研修、必要な体制を明らかにする。",
+    "example": "販売店向けに紹介手数料の条件、案件引き継ぎの手順、販売後の問い合わせ窓口を載せる。",
+    "importance": 3,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "usp",
+    "en": "Unique Selling Proposition",
+    "ja": "独自の売りの提案（USP）",
+    "parents": [
+      "proposition",
+      "difference"
+    ],
+    "related": [
+      "positioning",
+      "customer-value"
+    ],
+    "definition": "競合が提供していない、あるいは訴求していない具体的な便益を、一つの選ぶ理由にまとめる考え方。",
+    "purpose": "他社との違いが顧客にとって何を意味するかを短く伝える。",
+    "application": "競合比較と顧客面談で裏づけられた便益を見出しに採用し、成立条件を添える。",
+    "example": "「既設ラインを止めずに検査装置を後付け」を主見出しにし、対象設備と施工実例を示す。",
+    "importance": 5,
+    "source": "Rosser Reeves, Reality in Advertising（1961）／Creative Hall of Fame 著者紹介",
+    "url": "https://creativehalloffame.org/inductees/rosser-reeves/"
+  },
+  {
+    "id": "positioning",
+    "en": "Positioning",
+    "ja": "ポジショニング",
+    "parents": [
+      "proposition",
+      "difference"
+    ],
+    "related": [
+      "stp",
+      "usp",
+      "brand"
+    ],
+    "definition": "対象顧客が競合や代替策と比較するとき、自社にどのような位置を与えてほしいかを定めること。",
+    "purpose": "比較軸を選び、自社に合う顧客に認識してもらう。",
+    "application": "顧客が比較する軸を明示し、選択条件に合うケースを自社の得意領域として示す。",
+    "example": "大量生産の工場と比較される町工場が、試作品一個からの対応と図面相談の実例を前面に出す。",
+    "importance": 5,
+    "source": "Al Ries & Jack Trout, Positioning: The Battle for Your Mind",
+    "url": "https://books.google.com/books/about/Positioning_The_Battle_for_Your_Mind.html?id=hUTQ23Flv08C"
+  },
+  {
+    "id": "seven-t",
+    "en": "7-T Framework",
+    "ja": "7-Tフレームワーク",
+    "parents": [],
+    "related": [
+      "design",
+      "communication",
+      "delivery",
+      "product",
+      "service",
+      "brand",
+      "price",
+      "incentives",
+      "distribution",
+      "three-v"
+    ],
+    "definition": "商品・サービス・ブランド・価格・インセンティブ・コミュニケーション・流通から、市場に提供する内容を組み立てるChernevの枠組み。",
+    "purpose": "戦略で決めた価値提案を、相互に整合した施策へ落とし込む。",
+    "application": "七つの要素に沿って、対象商品・価格条件・伝え方・申込経路などの記載漏れを点検する。",
+    "example": "機器販売ページで、本体仕様、サポート、ブランド、価格、試用特典、説明資料、購入窓口を確認する。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "product",
+    "en": "Product",
+    "ja": "商品",
+    "parents": [
+      "design"
+    ],
+    "related": [
+      "seven-t",
+      "service",
+      "customer-value"
+    ],
+    "definition": "顧客の課題を解決するために提供する製品の機能・品質・構成などを定める要素。",
+    "purpose": "利用条件を満たす商品を顧客が判断できるようにする。",
+    "application": "製品ページの仕様を用途と対応づけ、比較表・図面・利用環境をそろえる。",
+    "example": "業務用照明の製品ページに、照度分布、対応電源、設置図、型番別比較を載せる。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "service",
+    "en": "Service",
+    "ja": "サービス",
+    "parents": [
+      "design"
+    ],
+    "related": [
+      "seven-t",
+      "product",
+      "distribution"
+    ],
+    "definition": "相談・設置・運用・保守など、相手のために行う活動によって価値を生む提供要素。",
+    "purpose": "活動の内容、進め方、受けられる支援を具体化する。",
+    "application": "成果物、依頼者側の作業、対応期間、サポートの範囲を時系列で示す。",
+    "example": "設備保守ページに点検項目、年間訪問回数、緊急時の初動、契約対象外の作業を掲載する。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "brand",
+    "en": "Brand",
+    "ja": "ブランド",
+    "parents": [
+      "design"
+    ],
+    "related": [
+      "seven-t",
+      "positioning"
+    ],
+    "definition": "名称や表現、それに結び付く連想・経験を通じて、提供者を識別し意味を与える要素。",
+    "purpose": "接点をまたいで認知や期待をそろえ、選択を支える。",
+    "application": "企業が約束する品質を言葉と事例で具体化し、製品紹介から採用情報まで表現を統一する。",
+    "example": "「修理して長く使える」という約束を、部品供給年数・修理窓口・整備事例で一貫して示す。",
+    "importance": 4,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "price",
+    "en": "Price",
+    "ja": "価格",
+    "parents": [
+      "design"
+    ],
+    "related": [
+      "seven-t",
+      "customer-value",
+      "incentives"
+    ],
+    "definition": "商品やサービスを得るための金銭的な対価と、その算定・支払いの条件。",
+    "purpose": "予算との適合や費用対効果を判断できるようにする。",
+    "application": "価格表に含まれる作業、追加料金の条件、見積もりの前提を添える。",
+    "example": "受託制作の料金案内で、基本費用、撮影の追加費用、更新費を分けた見積もり例を示す。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "incentives",
+    "en": "Incentives",
+    "ja": "インセンティブ",
+    "parents": [
+      "design"
+    ],
+    "related": [
+      "seven-t",
+      "price"
+    ],
+    "definition": "試用・購入・紹介などの行動を促すため、基本の提供条件に付加する金銭的・非金銭的な便益。",
+    "purpose": "行動をためらう要因に応じて、着手する理由をつくる。",
+    "application": "特典を適用する対象、期限、利用方法と、その後の通常条件を明示する。",
+    "example": "試験導入向けに無料の初期設定支援を設け、対象プランと受付期間を申込欄の近くに置く。",
+    "importance": 3,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  },
+  {
+    "id": "distribution",
+    "en": "Distribution",
+    "ja": "流通・提供経路",
+    "parents": [
+      "delivery"
+    ],
+    "related": [
+      "seven-t",
+      "collaborator-value",
+      "journey"
+    ],
+    "definition": "商品やサービスを入手・利用できるようにする、直販・代理店・オンラインなどの経路。",
+    "purpose": "必要な顧客が適切な窓口で提供を受けられるようにする。",
+    "application": "提供地域や契約形態に応じて、直販、取扱店、オンライン申込の窓口を案内する。",
+    "example": "郵便番号から設置対応店を探し、店舗ごとの対応機種と納期を確認して相談できる取扱店ページ。",
+    "importance": 4,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+  }
+]

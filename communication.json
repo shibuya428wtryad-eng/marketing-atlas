@@ -1,0 +1,533 @@
+[
+  {
+    "id": "value-selling",
+    "en": "Value-Based Selling",
+    "ja": "バリューセリング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "customer-value",
+      "proposition",
+      "fab"
+    ],
+    "definition": "顧客の業務や生活に生じる成果を軸に、対価を支払う理由を説明する営業手法。",
+    "purpose": "投資額と見込める効果を顧客自身が比較できるようにする。",
+    "application": "導入効果の計算式と前提条件を掲載し、利用者が自社の数字に置き換えられる構成にする。",
+    "example": "月間の請求書件数と処理時間を入力すると、導入前後の作業時間を比較できる試算表。",
+    "importance": 5,
+    "source": "Salesforce『What Is Sales?』",
+    "url": "https://www.salesforce.com/sales/what-is-sales/"
+  },
+  {
+    "id": "product-selling",
+    "en": "Product Selling",
+    "ja": "プロダクトセリング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "fab",
+      "product-marketing"
+    ],
+    "definition": "製品の機能、性能、仕様を中心に説明し、適合する買い手に提案する営業手法。",
+    "purpose": "条件が決まっている買い手の機種選定を助ける。",
+    "application": "製品ページで仕様の単位や測定条件をそろえ、同シリーズを横並びに比較する。",
+    "example": "加工機の対応材質、最大寸法、必要電源を一枚にまとめた比較表。",
+    "importance": 4,
+    "source": "Salesforce『What Is Solution Selling?』",
+    "url": "https://www.salesforce.com/blog/what-is-solution-selling/"
+  },
+  {
+    "id": "solution-selling",
+    "en": "Solution Selling",
+    "ja": "ソリューションセリング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "consultative-selling",
+      "spin"
+    ],
+    "definition": "顧客が抱える問題を特定し、その解決に必要な製品やサービスを組み合わせて提案する方法。",
+    "purpose": "複数の提供物が一つの課題の解決にどう役立つかを示す。",
+    "application": "課題を入り口にして、原因、支援の組み合わせ、導入事例の順にページを設計する。",
+    "example": "「棚卸しが終わらない」から読み始め、読み取り機器と運用研修を検討できるページ。",
+    "importance": 5,
+    "source": "Salesforce『What Is Solution Selling?』",
+    "url": "https://www.salesforce.com/blog/what-is-solution-selling/"
+  },
+  {
+    "id": "challenger-sales",
+    "en": "The Challenger Sale",
+    "ja": "チャレンジャーセールス",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "thought-leadership",
+      "educational-marketing"
+    ],
+    "definition": "顧客に新しい見方を提示し、相手の状況に合わせて意思決定を導く営業アプローチ。",
+    "purpose": "見落としていた課題や機会に顧客が気づくきっかけをつくる。",
+    "application": "一般的な見方を示した後、別の判断につながる調査結果と適用条件を提示する。",
+    "example": "調達単価と保守費を合算し、機器の選定順位が変わる例を示す解説。",
+    "importance": 3,
+    "source": "Salesforce『What is the Challenger Sales Methodology?』",
+    "url": "https://www.salesforce.com/blog/sales/challenger-sales-methodology/"
+  },
+  {
+    "id": "consultative-selling",
+    "en": "Consultative Selling",
+    "ja": "コンサルティブセリング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "spin",
+      "solution-selling"
+    ],
+    "definition": "質問と傾聴で顧客の状況を理解し、助言を通じて選択を支援する営業手法。",
+    "purpose": "顧客に合う提案を組み立て、継続して相談できる関係を築く。",
+    "application": "相談ページに初回で確認する内容と、面談後に受け取れる提案の例を載せる。",
+    "example": "現状、目標、予算を整理する初回相談シートと記入サンプル。",
+    "importance": 4,
+    "source": "Salesforce『What Is Consultative Sales?』",
+    "url": "https://www.salesforce.com/blog/sales/consultative-sales-approach/"
+  },
+  {
+    "id": "product-marketing",
+    "en": "Product Marketing",
+    "ja": "プロダクトマーケティング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "positioning",
+      "product-selling"
+    ],
+    "definition": "顧客理解をもとに製品の位置づけや訴求を定め、市場投入と利用拡大を支える活動。",
+    "purpose": "必要とする人に製品の用途と選定理由を伝える。",
+    "application": "製品トップから業種別の利用シーン、比較資料、導入ガイドに進める構成を作る。",
+    "example": "同じ在庫管理ツールの使い方を、小売店と卸売業の業務フロー別に示すページ。",
+    "importance": 4,
+    "source": "Product Marketing Alliance『What is product marketing?』",
+    "url": "https://www.productmarketingalliance.com/content/files/2025/01/What-is-product-marketing.pdf"
+  },
+  {
+    "id": "content-marketing",
+    "en": "Content Marketing",
+    "ja": "コンテンツマーケティング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "educational-marketing",
+      "journey"
+    ],
+    "definition": "対象読者が必要とする情報を継続的に制作・配信し、読者との関係を育てる活動。",
+    "purpose": "読者が調査や比較を進める過程で、自社を選択肢として認識できるようにする。",
+    "application": "検索語だけでなく検討段階ごとの疑問を整理し、記事から次の判断材料へリンクする。",
+    "example": "初めての購入ガイドから仕様比較表、導入事例へ進める特集ページ。",
+    "importance": 4,
+    "source": "American Marketing Association『Commonly Asked Marketing Questions』",
+    "url": "https://www.ama.org/pages/commonly-asked-marketing-questions/"
+  },
+  {
+    "id": "educational-marketing",
+    "en": "Educational Marketing",
+    "ja": "エデュケーショナルマーケティング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "content-marketing",
+      "expertise"
+    ],
+    "definition": "顧客が商品領域の知識や技能を身につけられる教材を通じて、理解と関係を深める活動。",
+    "purpose": "顧客が選定や利用の判断を自分で行えるようにする。",
+    "application": "前提知識を整理し、説明、実演、確認問題の順に理解を積み上げる。",
+    "example": "初心者が用紙とインキの相性を学び、自分の用途に合う仕様を選べる印刷講座。",
+    "importance": 3,
+    "source": "Journal of Retailing and Consumer Services『Does educating customers create positive word of mouth?』",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0969698921002046"
+  },
+  {
+    "id": "emotional-marketing",
+    "en": "Emotional Marketing",
+    "ja": "エモーショナルマーケティング",
+    "parents": [
+      "selling"
+    ],
+    "related": [
+      "brand-storytelling",
+      "customer-value"
+    ],
+    "definition": "安心、期待、共感などの感情に働きかけ、ブランドや体験への意味づけを促す活動。",
+    "purpose": "購買や相談に伴う気持ちを言語化し、顧客との接点をつくる。",
+    "application": "利用者の言葉と利用場面を取材し、その状況で感じた変化を紹介する。",
+    "example": "初めて工場を任された担当者が、現地研修で自信を得るまでを追うインタビュー。",
+    "importance": 3,
+    "source": "HubSpot『Emotional Advertising』",
+    "url": "https://blog.hubspot.com/marketing/emotions-in-advertising-examples"
+  },
+  {
+    "id": "eeat",
+    "en": "E-E-A-T",
+    "ja": "経験・専門性・権威性・信頼性",
+    "parents": [
+      "trust"
+    ],
+    "related": [
+      "social-proof",
+      "signaling"
+    ],
+    "definition": "Googleの検索品質評価で用いられる四つの観点。中心には信頼性があり、扱う話題に応じて必要な経験や専門性が変わる。",
+    "purpose": "読み手が情報源と根拠を確認できるコンテンツをつくる。",
+    "application": "執筆者、取材・検証方法、出典、更新日を記事の性質に合わせて明示する。",
+    "example": "設備の選び方を、実際の検証写真、測定条件、執筆者の担当領域とともに掲載する。",
+    "importance": 5,
+    "source": "Google 検索セントラル『有用で信頼性の高い、ユーザーを第一に考えたコンテンツの作成』",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja"
+  },
+  {
+    "id": "experience",
+    "en": "Experience",
+    "ja": "経験",
+    "parents": [
+      "eeat"
+    ],
+    "related": [
+      "brand-storytelling"
+    ],
+    "definition": "対象を使った、訪れた、実務で扱ったなど、発信者の直接経験に着目する観点。",
+    "purpose": "現場を知る人だからこそ分かる情報を届ける。",
+    "application": "実際に試した手順、条件、失敗した点を写真と一緒に残す。",
+    "example": "雨天の搬入作業で梱包方法を変更した経緯を記録した施工レポート。",
+    "importance": 4,
+    "source": "Google 検索セントラル『有用で信頼性の高い、ユーザーを第一に考えたコンテンツの作成』",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja"
+  },
+  {
+    "id": "expertise",
+    "en": "Expertise",
+    "ja": "専門性",
+    "parents": [
+      "eeat"
+    ],
+    "related": [
+      "educational-marketing"
+    ],
+    "definition": "扱うテーマに必要な知識や技能を発信者が備えているかを見る観点。",
+    "purpose": "読者が技術的な説明の根拠を判断できるようにする。",
+    "application": "担当者の専門領域と、選定・設計時に用いた判断基準を示す。",
+    "example": "設計者が材質ごとの耐熱条件と選定理由を図解する技術解説。",
+    "importance": 5,
+    "source": "Google 検索セントラル『有用で信頼性の高い、ユーザーを第一に考えたコンテンツの作成』",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja"
+  },
+  {
+    "id": "authoritativeness",
+    "en": "Authoritativeness",
+    "ja": "権威性",
+    "parents": [
+      "eeat"
+    ],
+    "related": [
+      "thought-leadership",
+      "signaling"
+    ],
+    "definition": "その分野で頼れる情報源として、発信者やサイトが認知されているかを見る観点。",
+    "purpose": "外部での評価を読者が確かめられるようにする。",
+    "application": "団体や主催者が公開している登壇・寄稿・受賞の記録にリンクする。",
+    "example": "業界団体の講習会で技術監修を担当した実績と、団体公式の開催記録。",
+    "importance": 4,
+    "source": "Google 検索セントラル『有用で信頼性の高い、ユーザーを第一に考えたコンテンツの作成』",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja"
+  },
+  {
+    "id": "trustworthiness",
+    "en": "Trustworthiness",
+    "ja": "信頼性",
+    "parents": [
+      "eeat"
+    ],
+    "related": [
+      "risk-reversal"
+    ],
+    "definition": "情報や取引をどの程度正確で誠実かつ安心して頼れるものと判断できるかを見る観点。",
+    "purpose": "情報の責任主体や取引条件を確認できるようにする。",
+    "application": "会社情報、問い合わせ窓口、価格に含まれる範囲を確認しやすい場所に置く。",
+    "example": "見積もりに含まれる標準作業と、追加料金が発生する条件の一覧。",
+    "importance": 5,
+    "source": "Google 検索セントラル『有用で信頼性の高い、ユーザーを第一に考えたコンテンツの作成』",
+    "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=ja"
+  },
+  {
+    "id": "social-proof",
+    "en": "Social Proof",
+    "ja": "ソーシャルプルーフ",
+    "parents": [
+      "trust"
+    ],
+    "related": [
+      "experience",
+      "trustworthiness"
+    ],
+    "definition": "判断に迷うとき、他者の選択や行動を手掛かりにする心理傾向。",
+    "purpose": "読者に近い条件での選択例を示し、検討の不確実さを減らす。",
+    "application": "掲載許可を得た顧客事例に規模、導入理由、担当者の評価を添える。",
+    "example": "従業員30名の企業が少人数での運用を想定して選定した経緯。",
+    "importance": 5,
+    "source": "Association for Psychological Science『The 7 Principles of Influence』",
+    "url": "https://www.psychologicalscience.org/observer/universal-principles-of-influence"
+  },
+  {
+    "id": "thought-leadership",
+    "en": "Thought Leadership",
+    "ja": "ソートリーダーシップ",
+    "parents": [
+      "trust"
+    ],
+    "related": [
+      "authoritativeness",
+      "challenger-sales"
+    ],
+    "definition": "ある分野に独自の洞察や論点を提示し、議論や意思決定に影響を与える活動。",
+    "purpose": "検討の早い段階から、その分野の相談相手として認知される。",
+    "application": "自社調査の方法と限界を示し、分析から得た問いや提案を公開する。",
+    "example": "物流担当者への調査をもとに、繁忙期の待機時間を減らす施策を考察するレポート。",
+    "importance": 3,
+    "source": "Edelman・LinkedIn『2026 B2B Thought Leadership Impact Report』",
+    "url": "https://www.edelman.com/sites/g/files/aatuss191/files/2026-11/2026%20Edelman-LinkedIn%20B2B%20Thought%20Leadership%20Impact%20Report.pdf"
+  },
+  {
+    "id": "signaling",
+    "en": "Signaling Theory",
+    "ja": "シグナリング理論",
+    "parents": [
+      "trust"
+    ],
+    "related": [
+      "authoritativeness",
+      "risk-reversal"
+    ],
+    "definition": "情報に偏りがある状況で、観察できる手掛かりから直接見えない品質や能力を推測する仕組みを説明する理論。",
+    "purpose": "契約前に判断しにくい提供能力を、検証可能な情報で伝える。",
+    "application": "認証を掲示する際に、認証機関、対象範囲、有効期間を確認できるようにする。",
+    "example": "品質管理の認証マークから、対象工場と認証登録情報に進める導線。",
+    "importance": 4,
+    "source": "Connelly & Zhou『Signaling Theory』Oxford Bibliographies",
+    "url": "https://doi.org/10.1093/obo/9780199846740-0234"
+  },
+  {
+    "id": "risk-reversal",
+    "en": "Risk Reversal",
+    "ja": "リスクリバーサル",
+    "parents": [
+      "trust"
+    ],
+    "related": [
+      "trustworthiness",
+      "signaling"
+    ],
+    "definition": "保証や試用を通じて、購入者が負う損失の一部を提供側が引き受ける手法。",
+    "purpose": "利用前に品質を確かめにくい取引の不安を小さくする。",
+    "application": "試用や保証の対象、期間、申し込み手順を価格や申込ボタンの近くに記載する。",
+    "example": "貸出機の試用期間、返送費、破損時の扱いを明記した案内。",
+    "importance": 4,
+    "source": "Journal of Economic Psychology『Perceived risk and risk relievers』",
+    "url": "https://www.sciencedirect.com/science/article/pii/0167487083900569"
+  },
+  {
+    "id": "branding",
+    "en": "Branding",
+    "ja": "ブランディング",
+    "parents": [
+      "difference"
+    ],
+    "related": [
+      "brand",
+      "positioning"
+    ],
+    "definition": "名前、表現、顧客体験を一貫させ、ブランドを識別する手掛かりと意味を育てる活動。",
+    "purpose": "利用者に覚えてもらい、期待する体験を想起してもらう。",
+    "application": "ページをまたいで自社の約束を一貫して示し、商品・支援内容で具体化する。",
+    "example": "「修理して長く使える」という方針を、部品供給年数と修理事例で示す製品サイト。",
+    "importance": 5,
+    "source": "American Marketing Association『Branding』",
+    "url": "https://www.ama.org/topics/brand-and-branding/"
+  },
+  {
+    "id": "value-messaging",
+    "en": "Communicating the Value Proposition",
+    "ja": "バリュープロポジションの伝達",
+    "parents": [
+      "difference"
+    ],
+    "related": [
+      "proposition",
+      "customer-value",
+      "vpc"
+    ],
+    "definition": "特定の顧客に提供する価値を、対象者が自分の課題と結び付けられる表現に落とし込む実務。",
+    "purpose": "訪問者が対象者、期待できる変化、選ぶ理由を短時間で理解できるようにする。",
+    "application": "冒頭に対象と効果を示し、直後に仕組みと根拠を置く。",
+    "example": "「一人経理の月末集計を一本化」という見出しから、連携できるデータと作業例を紹介する。",
+    "importance": 5,
+    "source": "Strategyzer『What great value propositions look like』",
+    "url": "https://www.strategyzer.com/library/great-value-propositions"
+  },
+  {
+    "id": "brand-storytelling",
+    "en": "Brand Storytelling",
+    "ja": "ブランドストーリーテリング",
+    "parents": [
+      "difference"
+    ],
+    "related": [
+      "branding",
+      "emotional-marketing",
+      "storybrand"
+    ],
+    "definition": "人物、出来事、転機のある語りを通じ、ブランドが大切にする価値を伝える方法。",
+    "purpose": "理念が実際の判断にどう表れるかを想像できるようにする。",
+    "application": "会社沿革から顧客に関係する判断を選び、当時の葛藤と結果まで描く。",
+    "example": "大量生産の依頼を受けた工房が、職人の仕上げ工程を残した理由を伝える開発秘話。",
+    "importance": 3,
+    "source": "Lundqvist et al.『The impact of storytelling on the consumer brand experience』",
+    "url": "https://doi.org/10.1057/bm.2012.15"
+  },
+  {
+    "id": "purpose-branding",
+    "en": "Purpose-Driven Branding",
+    "ja": "パーパスブランディング",
+    "parents": [
+      "difference"
+    ],
+    "related": [
+      "branding",
+      "golden-circle"
+    ],
+    "definition": "企業やブランドが社会で果たす目的を定め、判断や行動、対外的な表現に反映する考え方。",
+    "purpose": "自社の存在理由と日々の事業とのつながりを示す。",
+    "application": "理念ページから、目的に沿って選んだ事業やその進捗をたどれるようにする。",
+    "example": "「地域の移動手段を守る」という方針と、過疎地域の修理拠点を継続した経緯。",
+    "importance": 3,
+    "source": "Kantar『How can you build brand equity through meaningful purpose?』",
+    "url": "https://www.kantar.com/inspiration/brands/how-can-you-build-brand-equity-through-meaningful-purpose"
+  },
+  {
+    "id": "pas",
+    "en": "Problem–Agitate–Solution (PAS)",
+    "ja": "PAS法",
+    "parents": [
+      "copy"
+    ],
+    "related": [
+      "solution-selling"
+    ],
+    "definition": "読者の問題を示し、そのまま続いたときの影響を具体化したうえで解決策を示す構成。",
+    "purpose": "読み手が課題への対応を検討する理由を理解できるようにする。",
+    "application": "サービス紹介の導入部で、困りごと、実際の影響、対応方法の順に説明する。",
+    "example": "「申請書が見つからない」「確認待ちで支払いが遅れる」と示し、一元管理の仕組みを紹介。",
+    "importance": 4,
+    "source": "TextFormula『Copywriting Frameworks Library』",
+    "url": "https://gettextformula.com/frameworks"
+  },
+  {
+    "id": "fab",
+    "en": "Features–Advantages–Benefits (FAB)",
+    "ja": "FAB法",
+    "parents": [
+      "copy"
+    ],
+    "related": [
+      "product-selling",
+      "value-selling"
+    ],
+    "definition": "特徴、その特徴が生む利点、利用者が得る便益の順に製品価値を説明する構成。",
+    "purpose": "技術仕様を、使う人にとって意味のある選定理由に変える。",
+    "application": "各機能に、従来との違いと想定利用場面を一つずつ添える。",
+    "example": "「工具不要の蝶ねじ」「素手で取り外せる」「清掃のたびに工具を取りに戻る手間が省ける」。",
+    "importance": 5,
+    "source": "TextFormula『Copywriting Frameworks Library』",
+    "url": "https://gettextformula.com/frameworks"
+  },
+  {
+    "id": "bab",
+    "en": "Before–After–Bridge (BAB)",
+    "ja": "BAB法",
+    "parents": [
+      "copy"
+    ],
+    "related": [
+      "brand-storytelling",
+      "value-selling"
+    ],
+    "definition": "以前の状況、目指す変化、両者をつなぐ手段を並べる構成。",
+    "purpose": "施策によって何が変わり、その変化がどう実現するのかを示す。",
+    "application": "事例ページで導入前と導入後を同じ指標で並べ、改善に寄与した工程を説明する。",
+    "example": "「紙の予約台帳」「空き枠を全員で確認」「拠点共通の予約画面」の三段で紹介する。",
+    "importance": 4,
+    "source": "TextFormula『Copywriting Frameworks Library』",
+    "url": "https://gettextformula.com/frameworks"
+  },
+  {
+    "id": "spin",
+    "en": "SPIN Selling",
+    "ja": "SPIN式質問法",
+    "parents": [
+      "copy"
+    ],
+    "related": [
+      "consultative-selling",
+      "solution-selling"
+    ],
+    "definition": "状況、問題、影響、解決価値を引き出す四種類の質問を用いる営業手法。",
+    "purpose": "顧客が現状を振り返り、解決する価値を自分の言葉にできるようにする。",
+    "application": "商談用の質問法をWebに応用し、無理なく回答できる相談前ヒアリングを設計する。",
+    "example": "「現在の集計方法」「困る場面」「遅れが影響する業務」「改善後にしたいこと」を尋ねる相談票。",
+    "importance": 3,
+    "source": "Huthwaite International『Neil Rackham explains the origins of the SPIN acronym』",
+    "url": "https://www.huthwaiteinternational.com/blog/spin-acronym"
+  },
+  {
+    "id": "golden-circle",
+    "en": "The Golden Circle",
+    "ja": "ゴールデンサークル",
+    "parents": [
+      "copy"
+    ],
+    "related": [
+      "purpose-branding",
+      "branding"
+    ],
+    "definition": "Why（なぜ行うか）、How（どう実現するか）、What（何を提供するか）の三層で組織や活動を表すモデル。",
+    "purpose": "活動の動機と日々の仕事を結びつけて説明する。",
+    "application": "理念ページで、信念、そのための判断原則、具体的なサービスを順に示す。",
+    "example": "「地域で働き続けられるように」「移動の負担を減らして」「巡回修理を提供する」。",
+    "importance": 3,
+    "source": "Simon Sinek『Start with WHY』",
+    "url": "https://simonsinek.com/books/start-with-why"
+  },
+  {
+    "id": "storybrand",
+    "en": "StoryBrand Framework",
+    "ja": "ストーリーブランド",
+    "parents": [
+      "copy"
+    ],
+    "related": [
+      "brand-storytelling",
+      "value-messaging"
+    ],
+    "definition": "顧客を主人公、企業を案内役とし、問題、計画、行動、成否を含む物語としてメッセージを構成する手法。",
+    "purpose": "顧客が自分の目標と次の行動を理解できるようにする。",
+    "application": "サービスページに、顧客の望み、つまずき、支援内容、手順、相談先を配置する。",
+    "example": "初めて設備を導入する工場長を主人公に、現地調査から試運転までの道筋を示すページ。",
+    "importance": 3,
+    "source": "StoryBrand『How to Tell a Story』",
+    "url": "https://storybrand.com/wp-content/uploads/2016/01/HowToTellAStory-2.pdf"
+  }
+]
