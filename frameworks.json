@@ -1,10 +1,125 @@
 [
   {
+    "id": "five-c",
+    "en": "5-C Framework",
+    "ja": "5-Cフレームワーク",
+    "parents": [],
+    "related": [
+      "understanding",
+      "three-v",
+      "stp"
+    ],
+    "definition": "顧客・自社・競合・協力者・外部環境の5つの視点から、対象とする市場を捉える枠組み。",
+    "purpose": "誰のどんな需要に、どのような条件で応えられるかを見極める。",
+    "application": "企画前に5つの視点で事実と仮説を分け、顧客の選択肢と自社が応えられる範囲を整理する。",
+    "example": "イベント直前の増刷に困る主催者を想定。自社の印刷設備、競合の締切、配送会社の集荷時刻、開催時期の集中を調べる。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図1）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=6"
+  },
+  {
+    "id": "customers",
+    "en": "Customers",
+    "ja": "顧客",
+    "parents": [
+      "five-c"
+    ],
+    "related": [
+      "customer-value",
+      "jtbd",
+      "persona"
+    ],
+    "definition": "商品やサービスを選び、購入したり利用したりする人や組織。",
+    "purpose": "利用者や決裁者が重視する条件をつかむ。",
+    "application": "問い合わせ記録や面談から、発注のきっかけと選定条件を役割別に整理する。",
+    "example": "増刷を急ぐ担当者には納期の早見表、決裁者には追加費用を含む見積例を用意する。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図1）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=6"
+  },
+  {
+    "id": "company",
+    "en": "Company",
+    "ja": "自社",
+    "parents": [
+      "five-c"
+    ],
+    "related": [
+      "company-value",
+      "design"
+    ],
+    "definition": "顧客に価値を提供する主体。自社の資源、能力、制約を分析する。",
+    "purpose": "実現できる約束と、引き受けられない条件を明確にする。",
+    "application": "設備や人員を調べ、対応できる数量と納期をサービスページに明記する。",
+    "example": "自社印刷機で当日対応できる用紙と部数の一覧。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図1）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=6"
+  },
+  {
+    "id": "competitors",
+    "en": "Competitors",
+    "ja": "競合",
+    "parents": [
+      "five-c"
+    ],
+    "related": [
+      "positioning",
+      "usp"
+    ],
+    "definition": "顧客の同じ目的に応える他の事業者。比較の際には代替手段も考慮する。",
+    "purpose": "顧客が他の選択肢と比べて自社を選ぶ条件を特定する。",
+    "application": "顧客が実際に比較した候補を聞き、価格・納期・手間を同条件で比較する。",
+    "example": "会場近くの印刷店、ネット印刷、社内印刷で、受け取りまでの時間と費用を比較する。",
+    "importance": 5,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図1）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=6"
+  },
+  {
+    "id": "collaborators",
+    "en": "Collaborators",
+    "ja": "協力者",
+    "parents": [
+      "five-c"
+    ],
+    "related": [
+      "collaborator-value",
+      "distribution"
+    ],
+    "definition": "商品やサービスの実現や提供を支える外部の企業や個人。",
+    "purpose": "協力が必要な工程と責任の範囲を明らかにする。",
+    "application": "協力会社への引き継ぎ条件を確認し、問い合わせ先や対応地域を整理する。",
+    "example": "印刷会社の出荷締切と配送会社の地域別到着予定を組み合わせた納期表。",
+    "importance": 3,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図1）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=6"
+  },
+  {
+    "id": "context",
+    "en": "Context",
+    "ja": "外部環境（社会・市場の変化）",
+    "parents": [
+      "five-c"
+    ],
+    "related": [
+      "understanding",
+      "journey"
+    ],
+    "definition": "需要や供給に影響する社会、経済、制度、技術などの外部条件。",
+    "purpose": "なぜ今その需要が生じ、今後どう変わるかを考える。",
+    "application": "統計や問い合わせの推移を確かめ、顧客の行動が変わる時期に合わせて案内を出す。",
+    "example": "地域のイベント開催予定と過去の増刷依頼を照らし合わせ、繁忙期の注文期限を告知する。",
+    "importance": 4,
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図1）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=6"
+  },
+  {
     "id": "stp",
     "en": "STP Analysis",
     "ja": "STP分析",
     "parents": [
-      "understanding"
+      "understanding",
+      "proposition"
     ],
     "related": [
       "positioning",
@@ -112,7 +227,7 @@
     "purpose": "検索時の疑問と、体験後に共有される情報を設計に含める。",
     "application": "認知広告の遷移先に加え、指名検索・比較検索から到着するFAQや事例ページも整える。",
     "example": "展示会で製品を知った人が型番で検索し、仕様表を確認し、導入後に活用事例を社内共有できる製品ページ。",
-    "importance": 3,
+    "importance": 2,
     "source": "電通報「Dual AISASで考える、もっと売るための戦略」",
     "url": "https://dentsu-ho.com/articles/3100"
   },
@@ -141,11 +256,12 @@
     "en": "Elaboration Likelihood Model",
     "ja": "精緻化見込みモデル（ELM）",
     "parents": [
-      "understanding"
+      "understanding",
+      "communication"
     ],
     "related": [
-      "communication",
-      "journey"
+      "journey",
+      "social-proof"
     ],
     "definition": "受け手の動機と能力に応じ、論拠を吟味する程度や周辺的な手がかりの働きが変わると考える説得モデル。",
     "purpose": "読者が判断にかけられる時間や知識に合う情報を設計する。",
@@ -157,8 +273,8 @@
   },
   {
     "id": "three-v",
-    "en": "3-V Framework",
-    "ja": "3-Vフレームワーク",
+    "en": "3-V Market Value Principle",
+    "ja": "3-Vフレームワーク（三者の価値）",
     "parents": [
       "proposition"
     ],
@@ -170,8 +286,8 @@
     "application": "提案書で三者の便益を確認し、顧客向け・パートナー向けの訴求を適切なページに配分する。",
     "example": "修理受付サービスで、利用者の待ち時間短縮、自社の継続収益、修理店の安定受注を整理する。",
     "importance": 5,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図3）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=8"
   },
   {
     "id": "customer-value",
@@ -190,8 +306,8 @@
     "application": "顧客自身が比較する項目に沿って、効果と導入負担の双方を提示する。",
     "example": "導入事例に、作業時間の変化だけでなく、初期設定に要した人員と期間も記載する。",
     "importance": 5,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図3）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=8"
   },
   {
     "id": "company-value",
@@ -209,8 +325,8 @@
     "application": "利益や継続率に結び付く問い合わせを定義し、対応範囲と商談条件をページに反映する。",
     "example": "保守契約が事業の柱なら、単発修理ページにも年間契約の対象設備・条件を提示する。",
     "importance": 4,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図3）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=8"
   },
   {
     "id": "collaborator-value",
@@ -228,8 +344,8 @@
     "application": "代理店募集ページで報酬の仕組み、営業支援、研修、必要な体制を明らかにする。",
     "example": "販売店向けに紹介手数料の条件、案件引き継ぎの手順、販売後の問い合わせ窓口を載せる。",
     "importance": 3,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図3）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=8"
   },
   {
     "id": "usp",
@@ -247,7 +363,7 @@
     "purpose": "他社との違いが顧客にとって何を意味するかを短く伝える。",
     "application": "競合比較と顧客面談で裏づけられた便益を見出しに採用し、成立条件を添える。",
     "example": "「既設ラインを止めずに検査装置を後付け」を主見出しにし、対象設備と施工実例を示す。",
-    "importance": 5,
+    "importance": 4,
     "source": "Rosser Reeves, Reality in Advertising（1961）／Creative Hall of Fame 著者紹介",
     "url": "https://creativehalloffame.org/inductees/rosser-reeves/"
   },
@@ -279,14 +395,7 @@
     "parents": [],
     "related": [
       "design",
-      "communication",
       "delivery",
-      "product",
-      "service",
-      "brand",
-      "price",
-      "incentives",
-      "distribution",
       "three-v"
     ],
     "definition": "商品・サービス・ブランド・価格・インセンティブ・コミュニケーション・流通から、市場に提供する内容を組み立てるChernevの枠組み。",
@@ -294,18 +403,18 @@
     "application": "七つの要素に沿って、対象商品・価格条件・伝え方・申込経路などの記載漏れを点検する。",
     "example": "機器販売ページで、本体仕様、サポート、ブランド、価格、試用特典、説明資料、購入窓口を確認する。",
     "importance": 5,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図4・図5）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=9"
   },
   {
     "id": "product",
     "en": "Product",
     "ja": "商品",
     "parents": [
-      "design"
+      "design",
+      "seven-t"
     ],
     "related": [
-      "seven-t",
       "service",
       "customer-value"
     ],
@@ -314,18 +423,18 @@
     "application": "製品ページの仕様を用途と対応づけ、比較表・図面・利用環境をそろえる。",
     "example": "業務用照明の製品ページに、照度分布、対応電源、設置図、型番別比較を載せる。",
     "importance": 5,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図4・図5）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=9"
   },
   {
     "id": "service",
     "en": "Service",
     "ja": "サービス",
     "parents": [
-      "design"
+      "design",
+      "seven-t"
     ],
     "related": [
-      "seven-t",
       "product",
       "distribution"
     ],
@@ -334,37 +443,37 @@
     "application": "成果物、依頼者側の作業、対応期間、サポートの範囲を時系列で示す。",
     "example": "設備保守ページに点検項目、年間訪問回数、緊急時の初動、契約対象外の作業を掲載する。",
     "importance": 5,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図4・図5）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=9"
   },
   {
     "id": "brand",
     "en": "Brand",
     "ja": "ブランド",
     "parents": [
-      "design"
+      "design",
+      "seven-t"
     ],
     "related": [
-      "seven-t",
       "positioning"
     ],
     "definition": "名称や表現、それに結び付く連想・経験を通じて、提供者を識別し意味を与える要素。",
     "purpose": "接点をまたいで認知や期待をそろえ、選択を支える。",
-    "application": "企業が約束する品質を言葉と事例で具体化し、製品紹介から採用情報まで表現を統一する。",
-    "example": "「修理して長く使える」という約束を、部品供給年数・修理窓口・整備事例で一貫して示す。",
+    "application": "顧客がブランド名から何を思い浮かべるかを聞き、商品選びの手掛かりになる特性を明文化する。",
+    "example": "「このメーカーなら、故障しても長く使える」という購入者の声を紹介する製品ページ。",
     "importance": 4,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図4・図5）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=9"
   },
   {
     "id": "price",
     "en": "Price",
     "ja": "価格",
     "parents": [
-      "design"
+      "design",
+      "seven-t"
     ],
     "related": [
-      "seven-t",
       "customer-value",
       "incentives"
     ],
@@ -373,18 +482,18 @@
     "application": "価格表に含まれる作業、追加料金の条件、見積もりの前提を添える。",
     "example": "受託制作の料金案内で、基本費用、撮影の追加費用、更新費を分けた見積もり例を示す。",
     "importance": 5,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図4・図5）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=9"
   },
   {
     "id": "incentives",
     "en": "Incentives",
     "ja": "インセンティブ",
     "parents": [
-      "design"
+      "design",
+      "seven-t"
     ],
     "related": [
-      "seven-t",
       "price"
     ],
     "definition": "試用・購入・紹介などの行動を促すため、基本の提供条件に付加する金銭的・非金銭的な便益。",
@@ -392,18 +501,18 @@
     "application": "特典を適用する対象、期限、利用方法と、その後の通常条件を明示する。",
     "example": "試験導入向けに無料の初期設定支援を設け、対象プランと受付期間を申込欄の近くに置く。",
     "importance": 3,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図4・図5）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=9"
   },
   {
     "id": "distribution",
     "en": "Distribution",
     "ja": "流通・提供経路",
     "parents": [
-      "delivery"
+      "delivery",
+      "seven-t"
     ],
     "related": [
-      "seven-t",
       "collaborator-value",
       "journey"
     ],
@@ -412,7 +521,45 @@
     "application": "提供地域や契約形態に応じて、直販、取扱店、オンライン申込の窓口を案内する。",
     "example": "郵便番号から設置対応店を探し、店舗ごとの対応機種と納期を確認して相談できる取扱店ページ。",
     "importance": 4,
-    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed., pp. 10–11（図版資料）",
-    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=10"
+    "source": "Alexander Chernev, Strategic Marketing Management, 11th ed.（図版資料・図4・図5）",
+    "url": "https://chernev.com/wp-content/uploads/2025/09/StrategicMarketingManagement-11thEdition-Chernev.pdf#page=9"
+  },
+  {
+    "id": "direct-channel",
+    "en": "Direct Channel",
+    "ja": "直接流通（直販）",
+    "parents": [
+      "distribution"
+    ],
+    "related": [
+      "service",
+      "price"
+    ],
+    "definition": "生産者やサービス提供者が、販売仲介者を介さず顧客に直接販売する経路。",
+    "purpose": "購入や利用開始までの手順を自社で整え、顧客から直接反応を得る。",
+    "application": "自社サイトで見積もりから注文までの手順を示し、必要書類や追加費用を事前に伝える。",
+    "example": "印刷の仕様を選ぶと総額と到着予定日が分かり、そのまま入稿できる注文ページ。",
+    "importance": 4,
+    "source": "OpenStax, Principles of Marketing, 17.2 Types of Marketing Channels",
+    "url": "https://openstax.org/books/principles-marketing/pages/17-2-types-of-marketing-channels"
+  },
+  {
+    "id": "indirect-channel",
+    "en": "Indirect Channel",
+    "ja": "間接流通（代理店・小売店経由）",
+    "parents": [
+      "distribution"
+    ],
+    "related": [
+      "collaborators",
+      "collaborator-value"
+    ],
+    "definition": "代理店や小売店などの仲介者を通じて顧客に販売する経路。",
+    "purpose": "自社だけでは届きにくい地域や顧客に、取扱店を通じて商品を届ける。",
+    "application": "地域や商品から購入先を探せるようにし、見積もり・設置・修理の担当窓口を区別する。",
+    "example": "郵便番号で販売店を絞り込み、対応機種や設置の可否を確認して見積もりを頼める案内。",
+    "importance": 3,
+    "source": "OpenStax, Principles of Marketing, 17.2 Types of Marketing Channels",
+    "url": "https://openstax.org/books/principles-marketing/pages/17-2-types-of-marketing-channels"
   }
 ]

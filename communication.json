@@ -53,7 +53,7 @@
     "purpose": "複数の提供物が一つの課題の解決にどう役立つかを示す。",
     "application": "課題を入り口にして、原因、支援の組み合わせ、導入事例の順にページを設計する。",
     "example": "「棚卸しが終わらない」から読み始め、読み取り機器と運用研修を検討できるページ。",
-    "importance": 5,
+    "importance": 4,
     "source": "Salesforce『What Is Solution Selling?』",
     "url": "https://www.salesforce.com/blog/what-is-solution-selling/"
   },
@@ -72,7 +72,7 @@
     "purpose": "見落としていた課題や機会に顧客が気づくきっかけをつくる。",
     "application": "一般的な見方を示した後、別の判断につながる調査結果と適用条件を提示する。",
     "example": "調達単価と保守費を合算し、機器の選定順位が変わる例を示す解説。",
-    "importance": 3,
+    "importance": 1,
     "source": "Salesforce『What is the Challenger Sales Methodology?』",
     "url": "https://www.salesforce.com/blog/sales/challenger-sales-methodology/"
   },
@@ -99,16 +99,19 @@
     "id": "product-marketing",
     "en": "Product Marketing",
     "ja": "プロダクトマーケティング",
-    "parents": [
-      "selling"
-    ],
+    "parents": [],
     "related": [
       "positioning",
-      "product-selling"
+      "product-selling",
+      "understanding",
+      "proposition",
+      "design",
+      "communication",
+      "delivery"
     ],
     "definition": "顧客理解をもとに製品の位置づけや訴求を定め、市場投入と利用拡大を支える活動。",
     "purpose": "必要とする人に製品の用途と選定理由を伝える。",
-    "application": "製品トップから業種別の利用シーン、比較資料、導入ガイドに進める構成を作る。",
+    "application": "顧客調査から選ばれる理由を定め、製品仕様や価格に反映する。訴求内容と販売経路を決め、利用開始後の声を改善に活かす。",
     "example": "同じ在庫管理ツールの使い方を、小売店と卸売業の業務フロー別に示すページ。",
     "importance": 4,
     "source": "Product Marketing Alliance『What is product marketing?』",
@@ -119,7 +122,7 @@
     "en": "Content Marketing",
     "ja": "コンテンツマーケティング",
     "parents": [
-      "selling"
+      "marketing"
     ],
     "related": [
       "educational-marketing",
@@ -138,7 +141,7 @@
     "en": "Educational Marketing",
     "ja": "エデュケーショナルマーケティング",
     "parents": [
-      "selling"
+      "marketing"
     ],
     "related": [
       "content-marketing",
@@ -157,7 +160,7 @@
     "en": "Emotional Marketing",
     "ja": "エモーショナルマーケティング",
     "parents": [
-      "selling"
+      "marketing"
     ],
     "related": [
       "brand-storytelling",
@@ -167,24 +170,28 @@
     "purpose": "購買や相談に伴う気持ちを言語化し、顧客との接点をつくる。",
     "application": "利用者の言葉と利用場面を取材し、その状況で感じた変化を紹介する。",
     "example": "初めて工場を任された担当者が、現地研修で自信を得るまでを追うインタビュー。",
-    "importance": 3,
+    "importance": 2,
     "source": "HubSpot『Emotional Advertising』",
     "url": "https://blog.hubspot.com/marketing/emotions-in-advertising-examples"
   },
   {
     "id": "eeat",
     "en": "E-E-A-T",
-    "ja": "経験・専門性・権威性・信頼性",
-    "parents": [
-      "trust"
-    ],
+    "ja": "E-E-A-T（経験・専門性・権威性・信頼性）",
+    "parents": [],
     "related": [
       "social-proof",
-      "signaling"
+      "signaling",
+      "understanding",
+      "proposition",
+      "design",
+      "communication",
+      "delivery",
+      "trust"
     ],
     "definition": "Googleの検索品質評価で用いられる四つの観点。中心には信頼性があり、扱う話題に応じて必要な経験や専門性が変わる。",
     "purpose": "読み手が情報源と根拠を確認できるコンテンツをつくる。",
-    "application": "執筆者、取材・検証方法、出典、更新日を記事の性質に合わせて明示する。",
+    "application": "サイト全体で、誰がどんな経験や根拠に基づいて説明しているかを点検する。料金や契約条件、問い合わせ先の正確さも確かめる。",
     "example": "設備の選び方を、実際の検証写真、測定条件、執筆者の担当領域とともに掲載する。",
     "importance": 5,
     "source": "Google 検索セントラル『有用で信頼性の高い、ユーザーを第一に考えたコンテンツの作成』",
@@ -278,7 +285,7 @@
     "purpose": "読者に近い条件での選択例を示し、検討の不確実さを減らす。",
     "application": "掲載許可を得た顧客事例に規模、導入理由、担当者の評価を添える。",
     "example": "従業員30名の企業が少人数での運用を想定して選定した経緯。",
-    "importance": 5,
+    "importance": 4,
     "source": "Association for Psychological Science『The 7 Principles of Influence』",
     "url": "https://www.psychologicalscience.org/observer/universal-principles-of-influence"
   },
@@ -297,7 +304,7 @@
     "purpose": "検討の早い段階から、その分野の相談相手として認知される。",
     "application": "自社調査の方法と限界を示し、分析から得た問いや提案を公開する。",
     "example": "物流担当者への調査をもとに、繁忙期の待機時間を減らす施策を考察するレポート。",
-    "importance": 3,
+    "importance": 2,
     "source": "Edelman・LinkedIn『2026 B2B Thought Leadership Impact Report』",
     "url": "https://www.edelman.com/sites/g/files/aatuss191/files/2026-11/2026%20Edelman-LinkedIn%20B2B%20Thought%20Leadership%20Impact%20Report.pdf"
   },
@@ -316,7 +323,7 @@
     "purpose": "契約前に判断しにくい提供能力を、検証可能な情報で伝える。",
     "application": "認証を掲示する際に、認証機関、対象範囲、有効期間を確認できるようにする。",
     "example": "品質管理の認証マークから、対象工場と認証登録情報に進める導線。",
-    "importance": 4,
+    "importance": 3,
     "source": "Connelly & Zhou『Signaling Theory』Oxford Bibliographies",
     "url": "https://doi.org/10.1093/obo/9780199846740-0234"
   },
@@ -325,6 +332,7 @@
     "en": "Risk Reversal",
     "ja": "リスクリバーサル",
     "parents": [
+      "design",
       "trust"
     ],
     "related": [
@@ -333,7 +341,7 @@
     ],
     "definition": "保証や試用を通じて、購入者が負う損失の一部を提供側が引き受ける手法。",
     "purpose": "利用前に品質を確かめにくい取引の不安を小さくする。",
-    "application": "試用や保証の対象、期間、申し込み手順を価格や申込ボタンの近くに記載する。",
+    "application": "まず試用期間や返送費の負担を決める。次に、その条件と申し込み手順を料金表の近くで説明する。",
     "example": "貸出機の試用期間、返送費、破損時の扱いを明記した案内。",
     "importance": 4,
     "source": "Journal of Economic Psychology『Perceived risk and risk relievers』",
@@ -352,9 +360,9 @@
     ],
     "definition": "名前、表現、顧客体験を一貫させ、ブランドを識別する手掛かりと意味を育てる活動。",
     "purpose": "利用者に覚えてもらい、期待する体験を想起してもらう。",
-    "application": "ページをまたいで自社の約束を一貫して示し、商品・支援内容で具体化する。",
-    "example": "「修理して長く使える」という方針を、部品供給年数と修理事例で示す製品サイト。",
-    "importance": 5,
+    "application": "目指す印象を決め、商品紹介、購入後のメール、サポートまで一貫した体験を設計する。",
+    "example": "「初めてでも迷わない」という印象を育てるため、商品選びから初期設定、問い合わせまで同じ手順番号と用語で案内する。",
+    "importance": 4,
     "source": "American Marketing Association『Branding』",
     "url": "https://www.ama.org/topics/brand-and-branding/"
   },
@@ -394,7 +402,7 @@
     "purpose": "理念が実際の判断にどう表れるかを想像できるようにする。",
     "application": "会社沿革から顧客に関係する判断を選び、当時の葛藤と結果まで描く。",
     "example": "大量生産の依頼を受けた工房が、職人の仕上げ工程を残した理由を伝える開発秘話。",
-    "importance": 3,
+    "importance": 2,
     "source": "Lundqvist et al.『The impact of storytelling on the consumer brand experience』",
     "url": "https://doi.org/10.1057/bm.2012.15"
   },
@@ -413,7 +421,7 @@
     "purpose": "自社の存在理由と日々の事業とのつながりを示す。",
     "application": "理念ページから、目的に沿って選んだ事業やその進捗をたどれるようにする。",
     "example": "「地域の移動手段を守る」という方針と、過疎地域の修理拠点を継続した経緯。",
-    "importance": 3,
+    "importance": 1,
     "source": "Kantar『How can you build brand equity through meaningful purpose?』",
     "url": "https://www.kantar.com/inspiration/brands/how-can-you-build-brand-equity-through-meaningful-purpose"
   },
@@ -431,7 +439,7 @@
     "purpose": "読み手が課題への対応を検討する理由を理解できるようにする。",
     "application": "サービス紹介の導入部で、困りごと、実際の影響、対応方法の順に説明する。",
     "example": "「申請書が見つからない」「確認待ちで支払いが遅れる」と示し、一元管理の仕組みを紹介。",
-    "importance": 4,
+    "importance": 3,
     "source": "TextFormula『Copywriting Frameworks Library』",
     "url": "https://gettextformula.com/frameworks"
   },
@@ -450,7 +458,7 @@
     "purpose": "技術仕様を、使う人にとって意味のある選定理由に変える。",
     "application": "各機能に、従来との違いと想定利用場面を一つずつ添える。",
     "example": "「工具不要の蝶ねじ」「素手で取り外せる」「清掃のたびに工具を取りに戻る手間が省ける」。",
-    "importance": 5,
+    "importance": 4,
     "source": "TextFormula『Copywriting Frameworks Library』",
     "url": "https://gettextformula.com/frameworks"
   },
@@ -469,7 +477,7 @@
     "purpose": "施策によって何が変わり、その変化がどう実現するのかを示す。",
     "application": "事例ページで導入前と導入後を同じ指標で並べ、改善に寄与した工程を説明する。",
     "example": "「紙の予約台帳」「空き枠を全員で確認」「拠点共通の予約画面」の三段で紹介する。",
-    "importance": 4,
+    "importance": 3,
     "source": "TextFormula『Copywriting Frameworks Library』",
     "url": "https://gettextformula.com/frameworks"
   },
@@ -478,7 +486,8 @@
     "en": "SPIN Selling",
     "ja": "SPIN式質問法",
     "parents": [
-      "copy"
+      "selling",
+      "understanding"
     ],
     "related": [
       "consultative-selling",
@@ -488,7 +497,7 @@
     "purpose": "顧客が現状を振り返り、解決する価値を自分の言葉にできるようにする。",
     "application": "商談用の質問法をWebに応用し、無理なく回答できる相談前ヒアリングを設計する。",
     "example": "「現在の集計方法」「困る場面」「遅れが影響する業務」「改善後にしたいこと」を尋ねる相談票。",
-    "importance": 3,
+    "importance": 2,
     "source": "Huthwaite International『Neil Rackham explains the origins of the SPIN acronym』",
     "url": "https://www.huthwaiteinternational.com/blog/spin-acronym"
   },
@@ -507,7 +516,7 @@
     "purpose": "活動の動機と日々の仕事を結びつけて説明する。",
     "application": "理念ページで、信念、そのための判断原則、具体的なサービスを順に示す。",
     "example": "「地域で働き続けられるように」「移動の負担を減らして」「巡回修理を提供する」。",
-    "importance": 3,
+    "importance": 2,
     "source": "Simon Sinek『Start with WHY』",
     "url": "https://simonsinek.com/books/start-with-why"
   },
@@ -526,7 +535,7 @@
     "purpose": "顧客が自分の目標と次の行動を理解できるようにする。",
     "application": "サービスページに、顧客の望み、つまずき、支援内容、手順、相談先を配置する。",
     "example": "初めて設備を導入する工場長を主人公に、現地調査から試運転までの道筋を示すページ。",
-    "importance": 3,
+    "importance": 2,
     "source": "StoryBrand『How to Tell a Story』",
     "url": "https://storybrand.com/wp-content/uploads/2016/01/HowToTellAStory-2.pdf"
   }
