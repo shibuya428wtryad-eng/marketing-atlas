@@ -53,32 +53,31 @@ const normalized=(s:string)=>s.normalize('NFKC').toLowerCase().replace(/[\s・�
 function Directory(){const [params,setParams]=useSearchParams();const q=params.get('q')||'',cat=params.get('category')||'';const members=frameworkIds.includes(cat)?new Set(children(cat).map(c=>c.id)):descendants(cat);const entries=concepts.filter(n=>(!cat||cat===n.id||members.has(n.id))&&normalized(n.ja+n.en+n.id).includes(normalized(q)));function update(key:string,v:string){const next=new URLSearchParams(params);if(v)next.set(key,v);else next.delete(key);setParams(next,{replace:true})}
  return <><Crumbs items={[{id:'index',ja:'理論一覧'} as Concept]}/><div className="eyebrow">THEORY INDEX</div><h1 className="page-title">理論一覧</h1><div className="filters"><label>理論名<input className="form-control" type="search" value={q} onChange={e=>update('q',e.target.value)} placeholder="日本語・英語で検索"/></label><label>カテゴリー<select className="form-select" value={cat} onChange={e=>update('category',e.target.value)}><option value="">すべての領域</option>{[...roots,...frameworkIds,...crossIds].map(id=><option key={id} value={id}>{byId[id].ja}</option>)}</select></label></div><p className="count">{entries.length} 件の項目</p><div className="directory">{entries.map(n=><Link key={n.id} to={urlFor(n.id)} style={tint(roots.indexOf(group(n)))}><i className="dot"/><div><strong>{n.ja}</strong><small>{n.en}</small></div><span className="end">›</span></Link>)}</div>{!entries.length&&<p>一致する理論がありません。名称やカテゴリーを変更してください。</p>}</>}
 const planningPrompts = [
-  ['understanding', '誰が、何に困っていますか？', 'イベントの担当者が、急なチラシの増刷に困っている。'],
-  ['proposition', 'その人にとって、何が良くなりますか？', '追加のチラシがイベント当日に間に合う。'],
-  ['design', 'どうやって解決しますか？', '急ぎの注文用に、毎日印刷の時間を確保する。'],
-  ['communication', 'その良さをどう伝えますか？', 'サイトに「今日の注文でいつ届くか」を表示する。'],
-  ['delivery', 'どうやって届けますか？', 'ネットで注文を受け、会場に直接配送する。'],
+  ['understanding', '誰が、どんな場面で、何に困っていますか？　今はどう対処していますか？'],
+  ['proposition', 'この企画で、その人の何がどれだけ良くなりますか？'],
+  ['design', 'その変化を、どんな商品・サービスや仕組みで実現しますか？'],
+  ['communication', '相手が検討するとき、どこで何を見せれば、その価値を信じてもらえますか？'],
+  ['delivery', '相手はどこで申し込み、いつ・どこで受け取り、どう使い始めますか？'],
 ];
 
 function PlanningSheet() {
   return <article className="detail">
     <nav className="crumb" aria-label="パンくずリスト"><Link to="/">ホーム</Link><span>›</span>企画用質問シート</nav>
     <h1 className="page-title">企画用質問シート</h1>
-    <p>まずは、ひとことずつ答えてみましょう。</p>
+    <p>5つの問いに1〜2行ずつ答えると、企画の骨子がまとまります。未確認の内容には「仮説」と添えてください。</p>
     <ol className="list-unstyled">
-      {planningPrompts.map(([id, question], index) => (
-        <li key={id} className="detail-intro mb-2 px-3 py-2" style={tint(roots.indexOf(id))}>
-          <Link className="hint-link" to={urlFor(id)}>{index + 1}. {byId[id].ja}</Link>
-          <h2 className="fs-5 lh-base mt-1 mb-0">{question}</h2>
-        </li>
-      ))}
+      {planningPrompts.map(([id, question], index) => <li key={id} className="detail-intro mb-3" style={tint(roots.indexOf(id))}>
+        <h2 className="h5"><Link to={urlFor(id)}>{index + 1}. {byId[id].ja}</Link></h2>
+        <p className="mb-0">{question}</p>
+      </li>)}
     </ol>
-    <details className="mb-4">
-      <summary className="hint-link">回答例を見る（チラシの印刷）</summary>
-      <ol className="mt-2 lh-lg">
-        {planningPrompts.map(([id, , answer]) => <li key={id}>{answer}</li>)}
-      </ol>
-    </details>
+    <section><h2>企画を一文でまとめる</h2>
+      <p className="example">［対象者］が［場面・課題］に直面したとき、［手段］で［得られる変化］を実現する。</p>
+    </section>
+    <section><h2>実施条件と成功の判断</h2>
+      <ul><li>誰が担当し、いつまでに、いくらの予算で実施しますか？</li>
+      <li>いつまでに、何が、どれだけ変われば成功ですか？</li></ul>
+    </section>
     <Link className="index-link" to="/">全体体系図へ戻る</Link>
   </article>;
 }
